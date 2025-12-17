@@ -1,0 +1,126 @@
+{
+    "add_hover_pressed": false,
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 200,
+        "width": 200
+    },
+    "display": "QR Code Generator",
+    "events": {
+        "AAL": {
+            "caption": "On QR generated",
+            "doc": "Triggered when QR code is successfully generated",
+            "name": "on_qr_generated"
+        },
+        "AAM": {
+            "caption": "On download",
+            "doc": "Triggered when QR code is downloaded",
+            "name": "on_download"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Content",
+            "doc": "The text, URL, or data to encode in the QR code",
+            "editor": "DynamicValue",
+            "long_text": true,
+            "name": "content",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Size",
+            "default_val": 200,
+            "doc": "Size of the QR code in pixels",
+            "editor": "DynamicValue",
+            "name": "size",
+            "optional": true,
+            "rank": 1,
+            "value": "number"
+        },
+        "AAF": {
+            "caption": "Foreground Color",
+            "default_val": "rgba(0,0,0,1)",
+            "doc": "Color of the QR code pattern",
+            "editor": "Color",
+            "in_style": true,
+            "name": "foreground_color",
+            "optional": true,
+            "rank": 2
+        },
+        "AAG": {
+            "caption": "Background Color",
+            "default_val": "rgba(255,255,255,1)",
+            "doc": "Background color of the QR code",
+            "editor": "Color",
+            "in_style": true,
+            "name": "background_color",
+            "optional": true,
+            "rank": 3
+        },
+        "AAH": {
+            "caption": "Error Correction",
+            "default_val": "M",
+            "doc": "Error correction level (L=7%, M=15%, Q=25%, H=30%)",
+            "editor": "Dropdown",
+            "name": "error_correction",
+            "optional": true,
+            "options": "L, M, Q, H",
+            "rank": 4
+        },
+        "AAI": {
+            "caption": "Logo Image URL",
+            "doc": "Optional logo to display in center of QR code",
+            "editor": "DynamicValue",
+            "name": "logo_url",
+            "optional": true,
+            "rank": 5,
+            "value": "text"
+        },
+        "AAJ": {
+            "caption": "Logo Size (%)",
+            "default_val": 20,
+            "doc": "Size of the logo as percentage of QR code",
+            "editor": "DynamicValue",
+            "name": "logo_size",
+            "optional": true,
+            "rank": 6,
+            "value": "number"
+        }
+    },
+    "icon": "ion-qr-scanner",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": true,
+        "Border": true,
+        "BoxShadow": true,
+        "MinWidth": true,
+        "Padding": true,
+        "resizable": true
+    },
+    "states": {
+        "AAK": {
+            "caption": "QR Data URL",
+            "doc": "Base64 data URL of the generated QR code",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn '';\n}"
+            },
+            "name": "qr_data_url",
+            "value": "text"
+        },
+        "AAL": {
+            "caption": "Is Generated",
+            "doc": "Whether a QR code has been generated",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn false;\n}"
+            },
+            "name": "is_generated",
+            "value": "boolean"
+        }
+    }
+}
+
+

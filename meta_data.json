@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "utilities",
+        "1": "marketing"
+    },
+    "description": "## QR Code Generator Pro\n\nGenerate beautiful, customizable QR codes dynamically from any text, URL, or data.\n\n## Features\n- Generate QR codes from any text or URL\n- Customize colors (foreground and background)\n- Add logo/image in the center\n- Multiple sizes available\n- Download QR code as image\n- Error correction levels\n- Real-time preview\n\n## Use Cases\n- Restaurant menus\n- Event tickets\n- Product links\n- WiFi sharing\n- Contact cards (vCard)\n- Payment links\n- Marketing campaigns",
+    "license": "commercial",
+    "name": "QR Code Generator Pro",
+    "plugin_instructions": "## Quick Start\n1. Add the QR Code element to your page\n2. Set the 'Content' property with the text/URL to encode\n3. Customize colors and size\n4. Use the Download action to save the QR code"
+}
+
+
